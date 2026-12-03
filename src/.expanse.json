@@ -29,6 +29,34 @@
         1
       ]
     },
+    "a1f9ca88-f773-46d4-b4a8-0c4863c1b9c7": {
+      "components": {},
+      "geometry": null,
+      "id": "a1f9ca88-f773-46d4-b4a8-0c4863c1b9c7",
+      "imageTarget": {
+        "name": "ACTIVADORES_02"
+      },
+      "material": null,
+      "name": "Marcador · ACTIVADORES_02",
+      "order": 5.5,
+      "parentId": "9467805d-e950-42d7-98ca-55f6f469dffe",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
     "c034c1fc-b9e5-42fa-8b81-0bb6cd0000cc": {
       "components": {
         "__inre_aparicion__": {
@@ -137,6 +165,58 @@
         1,
         1
       ]
+    },
+    "fb488b5f-093a-487e-af80-1e4661f6538e": {
+      "components": {
+        "__inre_aparicion__": {
+          "id": "__inre_aparicion__",
+          "name": "inre-aparicion",
+          "parameters": {
+            "cubo": 0.664,
+            "demora": 0,
+            "esGltf": false,
+            "esTextura": true,
+            "esVideo": true
+          }
+        }
+      },
+      "geometry": {
+        "type": "plane",
+        "width": 1,
+        "height": 0.5625
+      },
+      "id": "fb488b5f-093a-487e-af80-1e4661f6538e",
+      "material": {
+        "type": "video",
+        "color": "#ffffff",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/VIDEO_2.mp4"
+        }
+      },
+      "name": "VIDEO_2",
+      "order": 6.5,
+      "parentId": "9467805d-e950-42d7-98ca-55f6f469dffe",
+      "position": [
+        0,
+        0.081,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "videoControls": {
+        "loop": true,
+        "paused": false
+      }
     },
     "feebb2f7-1475-4b15-9c6b-ea1d6fb82e2e": {
       "camera": {
